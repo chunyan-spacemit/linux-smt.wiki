@@ -57,7 +57,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | PWM || 04/11,2025  || '''Merged''' || [https://lore.kernel.org/all/20250429085048.1310409-1-guodong@riscstar.com/ v2, 04/29,2025] || [https://github.com/torvalds/linux/commit/27b5dfe4b4eaf490df6fa9d5d0bf95cd51abf563 v6.17] || guodong ||
 |-
-| Timer || 11/03,2026 || Review || [https://lore.kernel.org/spacemit/20261103-spacemit-soc-timer-v1-0-36722421db6e@linux.spacemit.com/ v1, 11/03,2026] || N/A || Troy ||
+| Timer || 11/03,2026 || '''Review''' || [https://lore.kernel.org/linux-riscv/20261117-spacemit-soc-timer-v2-0-9264d0ea7755@linux.spacemit.com/ v2, 11/17,2026] || N/A || Troy ||
 |-
 | UART || 04/11,2025 || '''Merged''' || [https://lore.kernel.org/all/20250411203828.1491595-2-elder@riscstar.com/ v4, 04/11,2025] || [https://github.com/torvalds/linux/commit/2c0594f9f0629a8b4d46e7e1bd069a0bafc2e350 v6.14] || Alex ||
 |-
@@ -79,7 +79,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | GMAC(eth) || 06/13,2025 || '''Merged''' || [https://lore.kernel.org/all/20250914-net-k1-emac-v12-0-65b31b398f44@iscas.ac.cn v12, 09/14,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/net/ethernet/spacemit?h=linux-6.18.y&id=bfec6d7f2001c7470c3cd261ae65a3ba8737f226 v6.18] || dram ||
 |-
-| USB2.0 || 08/12,2026 || Review || [https://lore.kernel.org/spacemit/20260927-b4-spacemit-k1-usb2-v3-0-ce7095896039@linux.spacemit.com v3 09/27,2026] || N/A || Junzhong Pan ||
+| USB2.0 || 08/12,2026 || '''Review''' || [https://lore.kernel.org/all/20261119-b4-spacemit-k1-usb2-v6-0-4a9add848728@linux.spacemit.com/ v6, 11/19,2026] || N/A || Junzhong Pan ||
 |-
 | USB3.0 || 04/07,2025 || '''Merged''' || [https://lore.kernel.org/all/20250407-b4-k1-usb3-v3-2-v1-0-bf0bcc41c9ba@whut.edu.cn/ v1, 04/07,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/usb/dwc3/dwc3-generic-plat.c?h=linux-6.18.y&id=e0b6dc00c701e600e655417aab1e100b73de821a v6.18] || Ze ||
 |-
@@ -95,7 +95,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | Display || m/d || N/A || x || N/A || - ||
 |-
-| GPU || m/d || N/A || x || N/A || - ||
+| GPU || 10/16,2026 || '''Review''' || [https://lore.kernel.org/linux-riscv/20261118-orangepi-gpu-v2-1-f68676f844eb@gmail.com/ v2, 11/19,2026] || N/A || Iker Pedrosa || DT node only
 |-
 | VPU || m/d || N/A || x || N/A || - ||
 |-
@@ -126,13 +126,13 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | Reset || 12/29,2025 || '''Merged''' || [https://lore.kernel.org/all/20260120-k3-reset-v3-0-effe87f4bdbe@riscstar.com v3, 01/20,2026] || [https://github.com/torvalds/linux/commit/938ce3b16582657e67f3bd8a7efa59089c467c90 v7.0] || guodong ||
 |-
-| Power Domain || 09/18,2026 || Review || [https://lore.kernel.org/spacemit/20261108-04-k3-pm-support-v3-0-b9dc0857039b@kernel.org/ v3, 11/08,2026] || N/A || dlan ||
+| Power Domain || 09/18,2026 || '''Review''' || [https://lore.kernel.org/linux-riscv/20261118-04-k3-pm-support-v5-0-42394acdf3e3@kernel.org/ v5, 11/19,2026] || N/A || dlan ||
 |-
 | I2C || 03/25,2026 || '''Merged''' || [https://lore.kernel.org/all/20260327-02-k3-i2c-v2-1-2119c0918868@kernel.org/ v2, 03/27,2026] || [https://github.com/torvalds/linux/commit/4f1e5c967231fefcd04290396724d519961ecffb v7.1] || dlan ||
 |-
 | PWM || 05/09,2026 || '''Merged''' || [https://lore.kernel.org/all/20260428-03-k3-pwm-drv-v2-0-a532bbe45556@kernel.org/ v2, 04/28,2026] || v7.2 || dlan ||
 |-
-| Timer || 11/03,2026 || Review || [https://lore.kernel.org/spacemit/20261103-spacemit-soc-timer-v1-0-36722421db6e@linux.spacemit.com/ v1, 11/03,2026] || N/A || Troy ||
+| Timer || 11/03,2026 || '''Review''' || [https://lore.kernel.org/linux-riscv/20261117-spacemit-soc-timer-v2-0-9264d0ea7755@linux.spacemit.com/ v2, 11/17,2026] || N/A || Troy ||
 |-
 | UART || 12/16,2025 || '''Merged''' || [https://lore.kernel.org/all/20251222-k3-basic-dt-v2-5-3af3f3cd0f8a@riscstar.com/ v2, 12/22,2025] || [https://github.com/torvalds/linux/commit/b5024e804ee06330486caf3087e1b0d91e3797a5 v7.0] || guodong ||
 |-
@@ -144,7 +144,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | DMA || 03/17,2026 || '''Merged''' || [https://lore.kernel.org/all/20260518-k3-pdma-v6-0-67fdf319a8f8@linux.spacemit.com/ v6, 05/18,2026] || v7.2 || Troy Mitchell ||
 |-
-|| eFuse (NVMEM) || 11/22,2026 || Review || [https://lore.kernel.org/linux-riscv/20261122173810.2409146-3-duge1256@gmail.com/ v3, 11/22,2026] || N/A || Jiayu Du || Provides calibration data for thermal
+|| eFuse (NVMEM) || 11/06,2026 || Review || [https://lore.kernel.org/linux-riscv/20261122173810.2409146-3-duge1256@gmail.com/ v3, 11/22,2026] || N/A || Jiayu Du || Provides calibration data for thermal
 |-
 !colspan="7" | Phase two
 |-
